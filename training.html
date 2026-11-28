@@ -370,7 +370,7 @@ body{background:radial-gradient(ellipse 65% 20% at 100% 24%,#28565755,transparen
 <meta property="og:description" content="脳波・心拍・筋電などの生体データを事業で使うための企業向け研修。オンライン講義12/9・12/14、対面実習12/22（東京・本郷）。">
 <meta property="og:url" content="https://fastneura.com/training.html">
 <link rel="canonical" href="https://fastneura.com/training.html">
-</head>
+<link rel="stylesheet" href="training-layout.css?v=20261129-1"></head>
 <body><a class="skip" href="#main-content">本文へスキップ</a><div class="reading-progress" aria-hidden="true"></div>
 
 
@@ -800,5 +800,5 @@ addEventListener('hashchange',openLegal);openLegal();
 
 <script>
 (()=>{const t=document.querySelector('.nav-toggle'),n=document.querySelector('.head-nav');function close(){n.classList.remove('is-open');t.setAttribute('aria-expanded','false');t.textContent='メニュー'}t.addEventListener('click',()=>{const o=t.getAttribute('aria-expanded')!=='true';n.classList.toggle('is-open',o);t.setAttribute('aria-expanded',String(o));t.textContent=o?'閉じる':'メニュー'});n.addEventListener('click',e=>{if(e.target.closest('a'))close()});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&t.getAttribute('aria-expanded')==='true'){close();t.focus()}});matchMedia('(min-width:821px)').addEventListener('change',close);const bar=document.querySelector('.reading-progress');let busy=false;function update(){bar.style.width=(100*scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight))+'%';busy=false}addEventListener('scroll',()=>{if(!busy){busy=true;requestAnimationFrame(update)}},{passive:true});addEventListener('resize',update);update()})();
-</script></body>
+</script><script src="training-interactions.js?v=20261129-1"></script></body>
 </html>
